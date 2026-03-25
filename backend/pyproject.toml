@@ -1,0 +1,19 @@
+[project]
+name = "family-simulation"
+version = "0.1.0"
+description = "Family Simulation AI - 赛博养娃"
+requires-python = ">=3.11"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
